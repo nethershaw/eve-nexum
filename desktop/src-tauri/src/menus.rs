@@ -7,7 +7,6 @@
 use tauri::menu::AboutMetadata;
 use tauri::menu::{CheckMenuItem, Menu, MenuItem, PredefinedMenuItem, Submenu};
 use tauri::{AppHandle, DynRuntime, Manager};
-use tauri_plugin_opener::OpenerExt;
 
 use crate::settings::Settings;
 use crate::{eve_logs, open_settings, show_main, tr, update, updater, AppState};
